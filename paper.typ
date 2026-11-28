@@ -1,4 +1,4 @@
-#set document(title: "R̲(⟨5,5,5⟩) ≤ 88")
+#set document(title: "R̲(⟨5,5,5⟩) ≤ 88", author: ("Astra", "Yifan Zhu"))
 #set page(paper: "a4", margin: (x: 27mm, top: 23mm, bottom: 23mm), numbering: "1")
 #set text(font: "Libertinus Serif", size: 12pt, lang: "en")
 #set par(justify: true, leading: 0.68em, spacing: 0.95em)
@@ -10,6 +10,7 @@
 #let tensor = $⊗$
 
 #align(center, text(size: 21pt)[$underline(R)(⟨5, 5, 5⟩) ≤ 88$])
+#align(center)[Astra & Yifan Zhu]
 #v(0.45em)
 
 *Abstract.* We give an explicit degeneration of the $5 times 5$ matrix multiplication
